@@ -4,8 +4,8 @@ import { FaGithub } from 'react-icons/fa';
 
 const Footer = () => (
     <div id="footer">
-        <p>Version 2.4.1</p>
-        <p>© 2025 Andrew Woska</p>
+        <p>Version 2.4.2</p>
+        <p>© 2026 Andrew Woska</p>
         <a href="https://github.com/agwoska" target="_blank" rel="noreferrer" aria-label="Save">
             <FaGithub />
         </a>
