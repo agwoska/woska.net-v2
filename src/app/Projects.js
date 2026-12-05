@@ -7,23 +7,29 @@ const Projects = () => (
         <div id="my-pubs">
             <h2>My Projects</h2>
             <p>
-                [P12] Dark and Darker Game Quest Tracker
-                [currently closed source, will be online soon]
+                [P15] Thinker - a stock trading optimizing algorithm
                 <br />
-                [P11] Logic Synthesis Engine Rewrite
+                [P14] Out-of-Order Dual-Issue RISC Processor
+                <br />
+                [P13] Dark and Darker Game Quest Tracker
+                [closed source]
+                <br />
+                [P12] Logic Synthesis Engine Rewrite
                 [<a href="https://github.com/agwoska/ec551prog1" rel="noreferrer">GitHub (Private)</a>]
                 <br />
-                [P10] Beaglebone Black Digital Twin
+                [P11] Beaglebone Black Digital Twin
                 <br />
-                [P9] Debt Collection in MA
+                [P10] Debt Collection in Massachusetts
                 <br />
-                [P8] LegSense (S3)
+                [P9] LegSense (S3)
                 <br />
-                [P7] DetectoVision
+                [P8] DetectoVision
                 [<a href="https://github.com/agwoska/DetectoVision" rel="noreferrer">GitHub</a>]
                 <br />
-                [P6] FPGA Synthesis Engine
+                [P7] FPGA Synthesis Engine
                 [<a href="https://github.com/LTYoung/ec551prog2" rel="noreferrer">GitHub</a>]
+                <br />
+                [P6] Modular Locker System
                 <br />
                 [P5] Haptic Reality Platform
                 <br />
